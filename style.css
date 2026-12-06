@@ -1,4 +1,7 @@
- line-height: 1.6;
+body {
+    background-color: red !important;
+}
+line-height: 1.6;
 }
 
 h1 {
