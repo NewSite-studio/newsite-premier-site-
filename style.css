@@ -117,3 +117,21 @@ p {
         font-size: 30px;
     }
 }
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 10px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-visuel {
+        width: 100%;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+}
