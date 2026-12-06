@@ -30,10 +30,11 @@ nav {
     gap: 20px;
 }
 
-.logo {
-    font-size: 28px;
-    font-weight: bold;
-    color: #176b3a;
+.logo img {
+    width: 90px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
 }
 
 .logo span {
