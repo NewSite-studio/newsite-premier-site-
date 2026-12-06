@@ -1,7 +1,8 @@
-body {
-    background-color: red !important;
-}
-line-height: 1.6;
+font-family: Arial, sans-serif;
+    background-color: red;
+    color: #222;
+    line-height: 1.6;
+    padding: 40px;
 }
 
 h1 {
@@ -17,8 +18,4 @@ h2 {
 
 p {
     margin-bottom: 15px;
-}
-
-body {
-    padding: 40px;
 }
