@@ -9,56 +9,25 @@ body {
     background-color: #f7faf7;
     color: #222;
     line-height: 1.6;
-    padding: 40px;
+    padding: 30px 40px;
 }
 
-h1 {
-    color: #176b3a;
-    font-size: 40px;
-    margin-bottom: 15px;
-}
+/* ===== BARRE DE NAVIGATION ===== */
 
-h2 {
-    color: #176b3a;
-    margin-top: 30px;
-}
-
-p {
-    margin-bottom: 15px;
-}
-display: flex;
-    list-style: none;
-    gap: 30px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #222;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #176b3a;
-}
-
-.bouton {
-    background-color: #176b3a;
-    color: white !important;
-    padding: 12px 20px;
-    border-radius: 8px;
-}
 header {
     background-color: white;
     padding: 20px 40px;
     border-radius: 12px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-    margin-bottom: 40px;
+    margin-bottom: 50px;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 .logo {
@@ -87,9 +56,64 @@ nav a:hover {
     color: #176b3a;
 }
 
+/* ===== BOUTON DE DEVIS ===== */
+
 .bouton {
     background-color: #176b3a;
     color: white !important;
     padding: 12px 20px;
     border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.bouton:hover {
+    background-color: #55b85a;
+}
+
+/* ===== TITRES ===== */
+
+h1 {
+    color: #176b3a;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #176b3a;
+    font-size: 28px;
+    margin-top: 35px;
+    margin-bottom: 10px;
+}
+
+/* ===== TEXTES ===== */
+
+p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* ===== PETITS ÉCRANS ===== */
+
+@media (max-width: 700px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
 }
